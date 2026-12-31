@@ -584,6 +584,28 @@
     "median_price": 32.98
   },
   {
+    "id": 39266556,
+    "master_id": 27632,
+    "title": "Slaughter Of The Soul",
+    "artist": "At The Gates",
+    "year": 2024,
+    "thumb": "https://i.discogs.com/HB3CIV4DQ1osbZ0RDJjRbo1krLZmrjGHs5tmhKjIyGk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjY2/NTU2LTE3OTY2NDUy/NDktMjA5NS5qcGVn.jpeg",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Death Metal"
+    ],
+    "formats": [
+      "Vinyl"
+    ],
+    "vinyl_color": "Red W/Black Marble",
+    "date_added": "2026-12-30T08:02:53-08:00",
+    "master_year": 1995,
+    "local_cover": "covers/39266556.jpg",
+    "median_price": 35.43
+  },
+  {
     "id": 29071228,
     "master_id": 5753,
     "title": "Bathory",
@@ -2905,6 +2927,28 @@
     "median_price": 24.99
   },
   {
+    "id": 4577704,
+    "master_id": 5582,
+    "title": "Transilvanian Hunger",
+    "artist": "Darkthrone",
+    "year": 2013,
+    "thumb": "https://i.discogs.com/ryl14UGYSdpg2tDfinlCnjY0qcwPIhMWMQ81sgFxucs/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Nzc3/MDQtMTY1NjQwOTcy/MS03OTc0LmpwZWc.jpeg",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Black Metal"
+    ],
+    "formats": [
+      "Vinyl"
+    ],
+    "vinyl_color": "",
+    "date_added": "2026-12-31T07:44:31-08:00",
+    "master_year": 1994,
+    "local_cover": "covers/4577704.jpg",
+    "median_price": 20.83
+  },
+  {
     "id": 33950805,
     "master_id": 34081,
     "title": "Time Out",
@@ -4385,6 +4429,30 @@
     "master_year": 2024,
     "local_cover": "covers/31971536.jpg",
     "median_price": 29.33
+  },
+  {
+    "id": 13346575,
+    "master_id": 13153,
+    "title": "Streetcleaner",
+    "artist": "Godflesh",
+    "year": 2019,
+    "thumb": "https://i.discogs.com/DvyVpetrvAuKhw9GjvgWyMZako2FXiEU74agHdQdVJU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzQ2/NTc1LTE1NTI1MDE0/NDctNjM0NC5qcGVn.jpeg",
+    "genres": [
+      "Electronic",
+      "Rock"
+    ],
+    "styles": [
+      "Industrial Metal",
+      "Experimental"
+    ],
+    "formats": [
+      "Vinyl"
+    ],
+    "vinyl_color": "",
+    "date_added": "2026-12-30T08:02:29-08:00",
+    "master_year": 1989,
+    "local_cover": "covers/13346575.jpg",
+    "median_price": 22.92
   },
   {
     "id": 18496924,
